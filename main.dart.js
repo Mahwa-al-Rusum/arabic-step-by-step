@@ -9941,7 +9941,7 @@ o=q<s.gt(l)?s.h(l,q):0
 if(p!==o)return p>o}return!1},
 b9G(){var s=0,r=A.u(t.C),q
 var $async$b9G=A.o(function(a,b){if(a===1)return A.q(b,r)
-for(;;)switch(s){case 0:q="2.9.5"
+for(;;)switch(s){case 0:q="2.9.6"
 s=1
 break
 case 1:return A.r(q,r)}})
